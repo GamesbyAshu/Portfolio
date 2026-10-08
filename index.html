@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashutosh Yadav | Unity Developer: Games, VR/AR and Simulations</title>
+  <meta name="description" content="Portfolio of Ashutosh Yadav, a Unity developer building games, VR/AR experiences, training simulations and multiplayer real-money games.">
+  <meta property="og:title" content="Ashutosh Yadav | Unity Developer">
+  <meta property="og:description" content="Games, VR/AR, simulations and multiplayer real-money games built in Unity.">
+  <meta property="og:image" content="assets/profile.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#top">Ashutosh<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#simulations">Simulations &amp; XR</a>
+      <a href="#games">Games</a>
+      <a href="#play">Play</a>
+      <a href="#multiplayer">Multiplayer</a>
+      <a href="#side">Web</a>
+      <a href="#experience">Experience</a>
+      <a id="navResume" href="#" download hidden>Download CV</a>
+      <a class="btn btn-small" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span> Open to work</p>
+        <h1>Ashutosh Yadav</h1>
+        <p class="hero-role">Unity Developer: Games, VR/AR and Simulations</p>
+        <p class="hero-lead">
+          I love games, and I build them. In 4+ years with Unity I have made VR and AR training
+          simulations, multiplayer real-money games and casual mobile games. When the work day ends,
+          I go back to working on my own games.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#featured">See my best work</a>
+          <a class="btn btn-ghost" href="#play">▶ Play my portfolio game</a>
+          <a class="btn btn-ghost" id="resumeBtn" href="#" download hidden>↓ Download CV</a>
+        </div>
+        <ul class="hero-stats" id="heroStats"></ul>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/profile.jpg" alt="Portrait of Ashutosh Yadav" width="900" height="1200">
+        <div class="hero-badge">
+          <span class="mono">PLAYER 1</span>
+          <strong>Unity · C# · XR</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <p class="mono level">START HERE</p>
+        <h2>Featured work</h2>
+        <p>Four projects that show what I do best. Each one says what I built, the hard part and how it ended.</p>
+      </div>
+      <div class="grid grid-top" id="featuredGrid"></div>
+    </section>
+
+    <!-- 01 SIMULATIONS -->
+    <section class="section" id="simulations">
+      <div class="section-head">
+        <p class="mono level">LEVEL 01</p>
+        <h2>Simulations, VR &amp; AR</h2>
+        <p>Training and learning experiences for medicine, industry and education. Click a card to watch.</p>
+      </div>
+      <div class="grid grid-featured" id="simFeatured"></div>
+      <div class="grid" id="simGrid"></div>
+    </section>
+
+    <!-- 02 GAMES -->
+    <section class="section" id="games">
+      <div class="section-head">
+        <p class="mono level">LEVEL 02</p>
+        <h2>Games</h2>
+        <p>The games I make for the fun of it, from our published game hub to jam entries and prototypes.</p>
+      </div>
+      <article class="omg" id="omg"></article>
+      <div class="grid" id="gamesGrid"></div>
+
+      <div class="sub-head">
+        <h3>Casual games</h3>
+        <p>Small mobile games and prototypes. Each card plays a short clip.
+          <a id="showreelLink" href="#" target="_blank" rel="noopener">Watch the full showreel ↗</a></p>
+      </div>
+      <div class="grid grid-clips" id="casualGrid"></div>
+    </section>
+
+    <!-- 03 PLAYABLE PORTFOLIO -->
+    <section class="section" id="play">
+      <div class="section-head">
+        <p class="mono level">LEVEL 03</p>
+        <h2>Play my portfolio</h2>
+        <p>My portfolio is also a game. Walk around and explore my work right here in the browser.</p>
+      </div>
+      <div class="player" id="player">
+        <button class="player-start" id="playerStart">
+          <span class="player-icon">▶</span>
+          <strong>Press Start</strong>
+          <small>Loads a Unity WebGL game. Best on desktop.</small>
+        </button>
+      </div>
+      <p class="player-links">
+        <a id="playerNewTab" href="#" target="_blank" rel="noopener">Open in a new tab ↗</a>
+      </p>
+    </section>
+
+    <!-- 04 MULTIPLAYER REAL-MONEY -->
+    <section class="section" id="multiplayer">
+      <div class="section-head">
+        <p class="mono level">LEVEL 04</p>
+        <h2>Multiplayer real-money games</h2>
+        <p>Card, table, crash and slot games built in Unity as a collaborator. Click any title to watch.</p>
+      </div>
+      <div class="grid grid-small" id="casinoGrid"></div>
+      <button class="btn btn-ghost show-more" id="casinoMore"></button>
+    </section>
+
+    <!-- 05 SIDE PROJECTS -->
+    <section class="section" id="side">
+      <div class="section-head">
+        <p class="mono level">BONUS STAGE</p>
+        <h2>Web projects</h2>
+        <p>Web apps and sites outside game development. I built them with AI coding tools: I plan the product and direct, test and ship the code.</p>
+      </div>
+      <div class="grid" id="sideGrid"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <p class="mono level">CAREER MODE</p>
+        <h2>Work experience</h2>
+        <p>4+ years with Unity, 3+ of them in industry.</p>
+      </div>
+      <div class="exp-layout">
+        <ol class="timeline" id="timeline"></ol>
+        <aside class="exp-side">
+          <p class="mono level">Education</p>
+          <div id="education"></div>
+          <p class="mono level exp-side-gap">Other key work</p>
+          <div id="highlights"></div>
+          <a class="btn exp-cv" id="expResume" href="#" download hidden>↓ Download CV (PDF)</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <p class="mono level">PLAYER PROFILE</p>
+        <h2>About me</h2>
+      </div>
+      <div class="about">
+        <div class="about-text">
+          <p>
+            I am a Unity developer and a game enthusiast based in Varanasi, India. I have 4+ years of
+            Unity experience, 3+ of them in industry, building for Android, PC, VR and Meta Quest.
+          </p>
+          <p>
+            I work across four areas: VR and AR experiences, training simulations,
+            multiplayer real-money games and casual games. My strengths are gameplay programming,
+            game architecture, multiplayer systems, backend integration and performance optimisation.
+          </p>
+          <p>
+            I now work as a freelance Unity developer, and I build my own games with White House Gaming, where we released
+            OMG - One More Game. I handle everything on it, from gameplay to backend to live operations.
+          </p>
+        </div>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <p class="mono level">CONTINUE?</p>
+      <h2>Let's build something</h2>
+      <p>Want to talk about a game or a project? The fastest way to reach me is email.</p>
+      <div class="contact-links" id="contactLinks"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ashutosh Yadav. Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <!-- VIDEO POPUP -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <div class="modal-video" id="modalVideo"></div>
+      <div class="modal-info">
+        <p class="mono role" id="modalRole"></p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <dl class="details" id="modalDetails"></dl>
+        <div class="tags" id="modalTags"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
