@@ -77,6 +77,29 @@ $("omg").innerHTML = `
     </div>
   </div>`;
 
+/* ---------- Volleyball Family ---------- */
+const volleyballIndex = registry.push(VOLLEYBALL) - 1;
+$("volleyball").innerHTML = `
+  <div class="omg-info">
+    <div class="omg-title">
+      <div>
+        <p class="mono role">PUBLISHED · ${esc(VOLLEYBALL.studio)}</p>
+        <h3>${esc(VOLLEYBALL.title)}</h3>
+      </div>
+    </div>
+    <p>${esc(VOLLEYBALL.desc)}</p>
+    <div class="tags">${tagsHtml(VOLLEYBALL.facts)}</div>
+    <div class="omg-actions">
+      <a class="btn" href="${esc(VOLLEYBALL.live)}" target="_blank" rel="noopener">Get it on Google Play ↗</a>
+      <button class="btn btn-ghost" data-project="${volleyballIndex}">Watch trailer ▶</button>
+    </div>
+  </div>
+  <button class="banner-trailer" data-project="${volleyballIndex}" aria-label="Watch Volleyball Family trailer">
+    <img src="${esc(VOLLEYBALL.thumb)}" alt="">
+    <span class="card-play" aria-hidden="true">▶</span>
+    <span class="trailer-label">Watch trailer</span>
+  </button>`;
+
 /* ---------- Hero, skills, contact ---------- */
 $("heroStats").innerHTML = [
   [SIMULATIONS.length + "+", "Simulations & XR"],
@@ -149,7 +172,7 @@ function playTrailer(path) {
   const box = $("modalVideo");
   box.querySelector("video").addEventListener("error", () => {
     box.classList.remove("loading");
-    box.innerHTML = '<p class="trailer-unavailable">Trailer coming soon.</p>';
+    box.innerHTML = '<p class="trailer-unavailable">Trailer unavailable. Please try again.</p>';
   }, { once: true });
 }
 

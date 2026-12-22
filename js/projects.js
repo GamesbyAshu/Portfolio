@@ -125,6 +125,17 @@ const FEATURED = [
 /* ---------- 01. Simulations, VR and AR ---------- */
 const SIMULATIONS = [
   {
+    title: "Watcher on the Wall",
+    role: "White House Gaming · Meta Quest",
+    desc: "A VR game for Meta Quest with levels, unlockable settings and an endless mode.",
+    tags: ["Unity", "VR", "Meta Quest"],
+    trailer: "assets/trailers/Watcher on the Wall - Store Trailer.mp4",
+    thumb: "assets/trailers/watcher-poster.jpg",
+    live: "https://www.meta.com/experiences/watcher-on-the-wall/1561114843750425/",
+    liveLabel: "Open in Meta Quest Store",
+    featured: true
+  },
+  {
     title: "Spine Surgery Simulation",
     desc: "A VR surgical trainer. The trainee picks real instruments from a tray (retractor, drill, forceps) and follows task prompts to open the cut and remove bone on a 3D patient, with a reference monitor beside the table.",
     tags: ["Unity", "C#", "VR", "Medical"],
@@ -225,19 +236,20 @@ const OMG = {
   }))
 };
 
+const VOLLEYBALL = {
+  title: "Volleyball Family",
+  studio: "White House Gaming",
+  role: "White House Gaming · Multiplayer",
+  desc: "An online multiplayer volleyball game for Android with 3D arcade matches.",
+  facts: ["Android", "Multiplayer", "Google Play"],
+  tags: ["Unity", "Multiplayer", "Android"],
+  live: "https://play.google.com/store/apps/details?id=com.volleyballpro.beachcourt",
+  liveLabel: "Get it on Google Play",
+  trailer: "assets/trailers/Volleyball Family - NPC Cinematic Action Cut.mp4",
+  thumb: "assets/trailers/volleyball-poster.jpg"
+};
+
 const GAMES = [
-  {
-    title: "Volleyball",
-    desc: "A volleyball game.",
-    tags: [],
-    trailer: "assets/trailers/volleyball.mp4"
-  },
-  {
-    title: "Watcher on the Wall",
-    desc: "A game project.",
-    tags: [],
-    trailer: "assets/trailers/watcher-on-the-wall.mp4"
-  },
   {
     title: "Horde Shooter",
     desc: "Survive waves of enemies. Plays in the browser, no install.",
