@@ -12,10 +12,10 @@ const registry = [];
 
 function card(p, opts = {}) {
   const i = registry.push(p) - 1;
-  const isLive = !p.video && !p.clip && p.live;
+  const isLive = !p.video && !p.clip && !p.trailer && p.live;
   const media = p.thumb
     ? `<img src="${esc(p.thumb)}" alt="" loading="lazy"${p.thumbPos ? ` style="object-position:${esc(p.thumbPos)}"` : ""}>`
-    : (isLive ? `<span class="card-letter">${esc(p.title.charAt(0))}</span>` : "");
+    : (isLive || p.trailer ? `<span class="card-letter">${esc(p.title.charAt(0))}</span>` : "");
   const badge = isLive ? `<span class="card-badge">${esc(p.liveLabel || "Open live")} ↗</span>`
                        : `<span class="card-play" aria-hidden="true">▶</span>`;
   const top = opts.top ? `<p class="mono role">${esc(p.role || "")}</p>` : "";
@@ -145,9 +145,20 @@ function playVideo(id) {
   setPlayer(`<iframe src="${drivePreview(id)}" allow="autoplay; fullscreen" allowfullscreen title="Project video"></iframe>`, "load");
 }
 
+function playTrailer(path) {
+  setPlayer(`<video src="${esc(path)}" controls autoplay playsinline></video>`, "loadeddata");
+  const box = $("modalVideo");
+  box.querySelector("video").addEventListener("error", () => {
+    box.classList.remove("loading");
+    box.innerHTML = '<p class="trailer-unavailable">Trailer coming soon.</p>';
+  }, { once: true });
+}
+
 function openModal(p) {
   lastFocus = document.activeElement;
-  if (p.clip) {
+  if (p.trailer) {
+    playTrailer(p.trailer);
+  } else if (p.clip) {
     setPlayer(`<video src="${esc(p.clip)}" controls autoplay loop playsinline></video>`, "loadeddata");
   } else {
     playVideo(p.video);
@@ -161,7 +172,7 @@ function openModal(p) {
   const live = p.live ? `<a class="btn btn-small" href="${esc(p.live)}" target="_blank" rel="noopener">${esc(p.liveLabel || "Open live")} ↗</a>` : "";
   const drive = p.clip
     ? `<a class="btn btn-ghost btn-small" href="${driveView(SHOWREEL)}" target="_blank" rel="noopener">Watch full showreel ↗</a>`
-    : `<a class="btn btn-ghost btn-small" href="${driveView(p.video)}" target="_blank" rel="noopener">Open video in Drive ↗</a>`;
+    : p.video ? `<a class="btn btn-ghost btn-small" href="${driveView(p.video)}" target="_blank" rel="noopener">Open video in Drive ↗</a>` : "";
   $("modalActions").innerHTML = `${live}${extra}${drive}`;
   modal.hidden = false;
   document.body.classList.add("no-scroll");

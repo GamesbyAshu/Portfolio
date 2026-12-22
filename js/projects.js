@@ -6,6 +6,7 @@
            The file must be shared as "Anyone with the link".
    thumb : image path. Leave it out to show a plain colour tile.
    live  : link that opens in a new tab (game / website / store).
+   trailer : local video path, relative to index.html.
    ============================================================ */
 
 const PROFILE = {
@@ -225,6 +226,18 @@ const OMG = {
 };
 
 const GAMES = [
+  {
+    title: "Volleyball",
+    desc: "A volleyball game.",
+    tags: [],
+    trailer: "assets/trailers/volleyball.mp4"
+  },
+  {
+    title: "Watcher on the Wall",
+    desc: "A game project.",
+    tags: [],
+    trailer: "assets/trailers/watcher-on-the-wall.mp4"
+  },
   {
     title: "Horde Shooter",
     desc: "Survive waves of enemies. Plays in the browser, no install.",
