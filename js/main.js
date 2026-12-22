@@ -30,7 +30,6 @@ function card(p, opts = {}) {
     : `<button class="${cls}" data-project="${i}">${inner}</button>`;
 }
 
-$("featuredGrid").innerHTML = FEATURED.map(p => card(p, { top: true })).join("");
 $("simFeatured").innerHTML = SIMULATIONS.filter(p => p.featured).map(p => card(p, { featured: true })).join("");
 $("simGrid").innerHTML = SIMULATIONS.filter(p => !p.featured).map(p => card(p)).join("");
 $("gamesGrid").innerHTML = GAMES.map(p => card(p)).join("");
@@ -82,7 +81,7 @@ $("omg").innerHTML = `
 $("heroStats").innerHTML = [
   [SIMULATIONS.length + "+", "Simulations & XR"],
   [CASINO.length + "+", "Multiplayer games"],
-  ["1", "Game on Play Store"]
+  ["30+", "Games on Play Store"]
 ].map(([n, l]) => `<li><strong>${n}</strong><span>${l}</span></li>`).join("");
 
 if (PROFILE.resume) {
